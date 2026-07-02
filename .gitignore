@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# TensorFlow / Keras logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================
+# SKRIPSI — Exclude file yang bukan bagian project
+# ============================================================
+
+# Dataset (terlalu besar / bukan kode)
+*.xlsx
+
+# Script analisis khusus skripsi
+bab4_1_analisis_dataset.py
+bab4_tabel_evaluasi.py
+
+# Hasil analisis bab 4.1 (grafik deskriptif dataset)
+hasil_bab4_1/
+hasil_bab4_1_ds2/
+hasil_bab4_evaluasi/
+
+# Eksperimen lama (hanya simpan hasil akhir)
+hasil_eksperimen/
+hasil_eksperimen_2/
